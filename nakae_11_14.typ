@@ -103,7 +103,7 @@ $
   W(f,alpha) = sinc(pi f n tau)tan(pi f tau) sin(alpha + pi f tau)
 $
 
-- sinc + 周期$1slash tau$で発散する関数 + 位相の影響 の形
+- sinc + $k slash 2 tau$(kは奇数)で発散する関数 + 位相の影響 の形
 
 == CP and PDD sequences
 最終的に、確率
